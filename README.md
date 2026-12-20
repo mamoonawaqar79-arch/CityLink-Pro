@@ -52,7 +52,8 @@ The city road network is stored in `Data/city.txt`.
 Add screenshots of all six module outputs here.
 
 ### City Graph
-![CityLinkPro City Graph](images/CityLinkPro_City_Graph%20(1).png).
+![CityLinkPro City Graph](images/CityLinkPro_City_Graph.png)
+CityLinkPro_City_Graph.png
 
 ### Author
 Individual Data Structures Lab Project.
