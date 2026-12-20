@@ -49,13 +49,15 @@ The city road network is stored in `Data/city.txt`.
 | Floyd-Warshall | O(V³) |
 
 ### Screenshots
+
 Add screenshots of all six module outputs here.
 
 ### City Graph
+
 ![CityLinkPro City Graph](images/CityLinkPro_City_Graph%20(1).png)
 
-
 ### Author
+
 Individual Data Structures Lab Project.
 
 **Project Name:** CityLinkPro
