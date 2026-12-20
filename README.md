@@ -50,7 +50,33 @@ The city road network is stored in `Data/city.txt`.
 
 ### Screenshots
 
-Add screenshots of all six module outputs here.
+
+### Screenshots
+
+**1. Location Directory**
+
+![Location Directory](images/location-directory.png)
+
+**2. City Map**
+
+![City Map](images/city-map.png)
+
+**3. Network Check**
+
+![Network Check](images/network-check.png)
+
+**4. Fibre Network Planner**
+
+![Fibre Network Planner](images/fibre-network.png)
+
+**5. Emergency Dispatch**
+
+![Emergency Dispatch](images/emergency-dispatch.png)
+
+**6. Fire Station Planner**
+
+![Fire Station Planner](images/fire-station.png)
+
 
 ### City Graph
 
