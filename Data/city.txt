@@ -1,0 +1,44 @@
+
+15 27
+City_Hospital H
+Sector_A N
+Sector_B N
+Main_Market N
+University N
+Civil_Hospital H
+Police_Station N
+Shopping_Mall N
+Railway_Station N
+Airport N
+Fire_Station N
+College N
+Bus_Terminal N
+Industrial_Area N
+Clinic H
+City_Hospital Sector_A 2.1
+Sector_A Sector_B 2.8
+Sector_B Main_Market 1.5
+City_Hospital University 4.0
+University Main_Market 2.2
+University Clinic 1.2
+Clinic Main_Market 3.0
+Sector_A University 3.6
+Civil_Hospital Sector_B 3.2
+Civil_Hospital Police_Station 2.4
+Police_Station Shopping_Mall 1.8
+Shopping_Mall Main_Market 2.0
+Shopping_Mall Railway_Station 3.1
+Railway_Station Bus_Terminal 1.6
+Bus_Terminal Airport 5.5
+Airport Industrial_Area 4.2
+Industrial_Area College 2.7
+College University 2.5
+College Fire_Station 1.9
+Fire_Station Clinic 3.4
+Fire_Station Police_Station 2.6
+Civil_Hospital Clinic 2.9
+Sector_B College 4.1
+Main_Market Bus_Terminal 3.8
+Railway_Station Industrial_Area 3.3
+City_Hospital Civil_Hospital 5.0
+Sector_A Police_Station 3.7
