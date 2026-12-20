@@ -1,10 +1,14 @@
+
 # CityLinkPro
+
 ## Smart City Network Planner
 
 ### Project Description
+
 CityLinkPro is a Java-based console application that helps manage and plan a smart city's road network using Data Structures and Algorithms.
 
 ### Technologies Used
+
 - Java
 - Eclipse IDE
 - Git and GitHub
@@ -19,6 +23,7 @@ CityLinkPro is a Java-based console application that helps manage and plan a sma
 6. **Fire Station Planner:** Floyd-Warshall algorithm.
 
 ### Data Structures
+
 - Graph
 - Hash Table
 - Adjacency List
@@ -27,9 +32,11 @@ CityLinkPro is a Java-based console application that helps manage and plan a sma
 - Min-Heap
 
 ### Input File
+
 The city road network is stored in `Data/city.txt`.
 
 ### How to Run
+
 1. Open Eclipse IDE.
 2. Import the CityLinkPro project.
 3. Open `src/CityLikPro/Main.java`.
@@ -50,33 +57,37 @@ The city road network is stored in `Data/city.txt`.
 
 ### Screenshots
 
-
-### Screenshots
-
 **1. Location Directory**
 
-![Location Directory](images/location-directory.png)
+![Location Directory](screenshot%201.PNG)
 
 **2. City Map**
 
-![City Map](images/city-map.png)
+![City Map](city%20map%20screenshot%202.PNG)
 
 **3. Network Check**
 
-![Network Check](images/network-check.png)
+![Network Check](network%20check%204.PNG)
 
 **4. Fibre Network Planner**
 
-![Fibre Network Planner](images/fibre-network.png)
+![Fibre Network Planner](fiber%20network%206.PNG)
 
 **5. Emergency Dispatch**
 
-![Emergency Dispatch](images/emergency-dispatch.png)
+![Emergency Dispatch](emergency%20dispatch%207.PNG)
 
 **6. Fire Station Planner**
 
-![Fire Station Planner](images/fire-station.png)
+![Fire Station Planner](fire%20startion%208.PNG)
 
+**7. BFS Traversal**
+
+![BFS Traversal](BFS%20screenshot%203.PNG)
+
+**8. Fewest Roads**
+
+![Fewest Roads](fewest%205.PNG)
 
 ### City Graph
 
